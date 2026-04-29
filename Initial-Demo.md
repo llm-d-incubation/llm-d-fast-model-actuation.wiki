@@ -8,8 +8,8 @@ The concise 2-minute [recording](https://youtu.be/4ecoaz0TL2s) has two terminal 
 
 **The left-hand side window demonstrates FMA's fast actuation**, the right-hand side window shows a cold start.
 
-- Left window: In two minutes, FMA is able to complete **10** [hot model switch + inferencing].
-- Right window: As the baseline, two minutes is needed for a model to cold-start and finish **1** inferencing.
+- Left window: In two minutes, FMA is able to complete **10** [hot model switch + inference].
+- Right window: As the baseline, two minutes is needed for a model to cold-start and finish **1** inference.
 
 
 ### Setup
@@ -23,11 +23,11 @@ FMA uses [vLLM](https://docs.vllm.ai/en/latest/) to serve the models. The three 
 - TechxGenus/Meta-Llama-3-70B-Instruct-GPTQ
 
 FMA leverages vLLM's sleep mode. For each inference request, FMA does the following:
-1. wakes up the corresponding model in response to user's inference request
+1. wakes up the corresponding model in response to a user's inference request
 2. fulfills the inference request
 3. puts the model back to sleep mode
 
-The GPU used in this demo is a nVidia H100.
+The GPU used in this demo is an NVIDIA H100.
 
 
 ### More information

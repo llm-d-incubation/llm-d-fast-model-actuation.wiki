@@ -17,12 +17,12 @@ FMA is part of the [llm-d](https://llm-d.ai/) ecosystem. This demo is deployed o
 - Inference scheduler for llm-d: https://github.com/llm-d/llm-d-inference-scheduler/
 - Kubernetes Gateway API Inference Extension: https://gateway-api-inference-extension.sigs.k8s.io/
 
-FMA uses [vLLM](https://docs.vllm.ai/en/latest/) to serve the models. The three models used in this demo are:
+FMA uses [vLLM](https://docs.vllm.ai/en/latest/) to serve the models. The three models used in turn by this demo are:
 - deepseek-ai/DeepSeek-R1-Distill-Llama-8B
 - ibm-granite/granite-3.3-8b-instruct
 - TechxGenus/Meta-Llama-3-70B-Instruct-GPTQ
 
-FMA leverages vLLM's sleep mode. For each inference request, FMA does the following:
+FMA leverages vLLM's sleep mode. For each inference request in the demo, FMA does the following:
 1. wakes up the corresponding model in response to a user's inference request
 2. fulfills the inference request
 3. puts the model back to sleep mode

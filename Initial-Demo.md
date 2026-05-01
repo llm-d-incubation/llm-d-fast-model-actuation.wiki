@@ -4,7 +4,7 @@ Watch a recording of the demo here: https://youtu.be/4ecoaz0TL2s
 
 <img src="https://github.com/user-attachments/assets/49549cdd-da4c-44a5-a2b2-93f2c45867a3"
      alt="FMA highlights"
-     width="60%" />
+     width="100%" />
 
 ### The recording explained
 The concise 2-minute [recording](https://youtu.be/4ecoaz0TL2s) has two terminal windows side by side for comparison.

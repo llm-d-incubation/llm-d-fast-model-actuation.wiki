@@ -14,7 +14,7 @@ The concise 2-minute [recording](https://youtu.be/4ecoaz0TL2s) has two terminal 
 - Left window: In two minutes, FMA is able to complete **10** [hot model switch + inference].
 - Right window: As the baseline, two minutes is needed for a model to cold-start and finish **1** inference.
 
-The GPU used in this demo is one NVIDIA H100 shared by three LLMs.
+The GPU used in this demo is one NVIDIA H100 shared by all the three LLMs.
 
 ### Setup
 FMA is part of the [llm-d](https://llm-d.ai/) ecosystem. This demo is deployed on top of
